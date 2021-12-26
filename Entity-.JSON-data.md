@@ -31,7 +31,5 @@ Data is defined twice hierarchically, once as a fallback for every species, and 
 
 * `flags` (Map<string, integer>): Additional data specific to each mob, keys should be enough to identify the purpose of the flag value. Do note that flags need to be interpreted in-code and will not work if the class file has not been setup to interpret it
 
-* `spawnBiomes` (List<String>): List of Biome Categories where the variant can spawn. Valid categories are `taiga`, `extreme_hills`, `jungle`, `mesa`, `plains`, `savanna`, `icy`, `the_end`, `beach`, `forest`, `ocean`, `desert`, `river`, `swamp`, `mushroom` and `nether`. Do note that certain ocean mobs do use their own hardcoded approach, the goal is to eventually flexibilize this system to allow more granularity.
-
-
+* `spawnBiomes`: As of 1.5.1, this last entry has its own dedicated wiki page, due to it using its own custom syntax, see [Spawn Biome Data page](https://github.com/RayTrace082/untamedwilds/wiki/Spawn-Biome-Data) 
 
