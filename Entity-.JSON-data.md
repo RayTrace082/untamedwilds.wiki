@@ -27,7 +27,7 @@ Data is defined twice hierarchically, once as a fallback for every species, and 
 
 * `skins` (integer): Defines how many skins each mob has. This value is a two-digit number, where the first digit represents how many skins a mob has, and the second digit how many rare skins the mob has (eg. Green Arowana have 12, 1 normal skin, 2 rare skins). Skins matching the defined numbers should be present in the appropiate folder, suffixed with _n or _nr (where n is replaced with the number)
 
-* `sounds` (Map<string, string>): Defines the sounds used by every variant in certain actions. Valid keys are `ambient`, `hurt`, `death` and `threat`, each of which points towards the sound's Resource Location. Do note that a few of the sound events cannot be edited in this manner (eg. Bear cub sounds)
+* `sounds` (Map<string, string>): Defines the sounds used by every variant in certain actions. Valid keys are `ambient`, `hurt`, `death` and `threat`, each of which points towards the sound's Resource Location. Do note that a few of the sound events cannot be edited in this manner (eg. Bear cub sounds), and that any defined sound event must be properly registered through a mod
 
 * `flags` (Map<string, integer>): Additional data specific to each mob, keys should be enough to identify the purpose of the flag value. Do note that flags need to be interpreted in-code and will not work if the class file has not been setup to interpret it
 
